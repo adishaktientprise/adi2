@@ -1,1 +1,3 @@
-# adi2
+# Adi Shakti Enterprise Website
+
+Static site for GitHub Pages deployment.
